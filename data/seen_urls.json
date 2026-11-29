@@ -1,26 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://openai.com/index/combatting-adversarial-distillation",
-      "date": "2026-11-21"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/11/511610.html",
-      "date": "2026-11-21"
-    },
-    {
-      "url": "https://www.theverge.com/podcast/1038701/anthropic-ipo-ai-safety-openai-nvidia-structure",
-      "date": "2026-11-21"
-    },
-    {
-      "url": "https://www.theverge.com/games/1038099/chess-classic-games-expansion-ai",
-      "date": "2026-11-21"
-    },
-    {
-      "url": "https://www.theverge.com/tech/1039554/un-regulations-killer-robots",
-      "date": "2026-11-21"
-    },
-    {
       "url": "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music",
       "date": "2026-11-22"
     },
@@ -403,6 +383,30 @@
     {
       "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
       "date": "2026-11-28"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/11/513627.html",
+      "date": "2026-11-29"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/11/513611.html",
+      "date": "2026-11-29"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/11/513721.html",
+      "date": "2026-11-29"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/11/513695.html",
+      "date": "2026-11-29"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/11/513654.html",
+      "date": "2026-11-29"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/11/513642.html",
+      "date": "2026-11-29"
     }
   ]
 }
