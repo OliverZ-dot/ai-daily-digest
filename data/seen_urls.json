@@ -1,78 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://arxiv.org/abs/2611.27741",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://arxiv.org/abs/2602.13217",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.27443",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.27443",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.26870",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.27741",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.27443",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://arxiv.org/abs/2602.03955",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.10285",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.03100",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1040134/anthropic-claude-ship-ai-pull-requests",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://www.theverge.com/policy/1040096/trump-nvidia-jensen-huang-reinstated",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://www.theverge.com/science/1040497/ai-data-centers-electricity-un-climate-summit",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://www.theverge.com/tech/1040428/nvidia-jensen-huang-ceo-return",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://www.theverge.com/gadgets/1040357/nothing-ear-note-earbuds-ai-recording",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://huggingface.co/blog/allenai/robotrack",
-      "date": "2026-11-23"
-    },
-    {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1040255/x-grok-ai-deepfakes-oregon-virginia-lawsuit",
-      "date": "2026-11-23"
-    },
-    {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1040652/jensen-huang-nvidia-trump-reinstated",
       "date": "2026-11-24"
     },
@@ -455,6 +383,18 @@
     {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
       "date": "2026-11-30"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/514071.html",
+      "date": "2026-12-01"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/514038.html",
+      "date": "2026-12-01"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/514008.html",
+      "date": "2026-12-01"
     }
   ]
 }
