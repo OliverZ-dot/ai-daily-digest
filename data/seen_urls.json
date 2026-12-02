@@ -1,70 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1040652/jensen-huang-nvidia-trump-reinstated",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1040819/welcome-to-elite-impunity-jensen-huang",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/11/512297.html",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/11/512370.html",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/11/512362.html",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/11/512354.html",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/11/512348.html",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/11/512343.html",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://www.theverge.com/tech/1041222/jensen-huang-nvidia-scandal-deepfakes",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-      "date": "2026-11-24"
-    },
-    {
-      "url": "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "date": "2026-11-24"
-    },
-    {
       "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
       "date": "2026-11-25"
     },
@@ -467,6 +403,26 @@
     {
       "url": "https://arxiv.org/abs/2611.37703",
       "date": "2026-12-01"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/514404.html",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/514400.html",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/514331.html",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/514391.html",
+      "date": "2026-12-02"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/514369.html",
+      "date": "2026-12-02"
     }
   ]
 }
