@@ -1,62 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "date": "2026-11-25"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/11/512478.html",
-      "date": "2026-11-25"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/11/512538.html",
-      "date": "2026-11-25"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/11/512532.html",
-      "date": "2026-11-25"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/11/512515.html",
-      "date": "2026-11-25"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/11/512498.html",
-      "date": "2026-11-25"
-    },
-    {
-      "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "date": "2026-11-25"
-    },
-    {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
-      "date": "2026-11-25"
-    },
-    {
-      "url": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
-      "date": "2026-11-25"
-    },
-    {
-      "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-      "date": "2026-11-25"
-    },
-    {
-      "url": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
-      "date": "2026-11-25"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/11/512748.html",
-      "date": "2026-11-25"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/11/512727.html",
-      "date": "2026-11-25"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/11/512715.html",
-      "date": "2026-11-25"
-    },
-    {
       "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
       "date": "2026-11-26"
     },
@@ -451,6 +395,18 @@
     {
       "url": "https://huggingface.co/blog/allenai/molmoweb2",
       "date": "2026-12-02"
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/514545.html",
+      "date": "2026-12-03"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/514540.html",
+      "date": "2026-12-03"
     }
   ]
 }
