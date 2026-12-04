@@ -1,78 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "date": "2026-11-26"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/11/512952.html",
-      "date": "2026-11-26"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/11/512942.html",
-      "date": "2026-11-26"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/11/512916.html",
-      "date": "2026-11-26"
-    },
-    {
-      "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "date": "2026-11-26"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/11/512897.html",
-      "date": "2026-11-26"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.32238",
-      "date": "2026-11-26"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.33162",
-      "date": "2026-11-26"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.33639",
-      "date": "2026-11-26"
-    },
-    {
-      "url": "https://arxiv.org/abs/2508.20637",
-      "date": "2026-11-26"
-    },
-    {
-      "url": "https://arxiv.org/abs/2610.32216",
-      "date": "2026-11-26"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.31475",
-      "date": "2026-11-26"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.32209",
-      "date": "2026-11-26"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.32238",
-      "date": "2026-11-26"
-    },
-    {
-      "url": "https://arxiv.org/abs/2611.32533",
-      "date": "2026-11-26"
-    },
-    {
-      "url": "https://arxiv.org/abs/2511.21460",
-      "date": "2026-11-26"
-    },
-    {
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "date": "2026-11-26"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/11/513021.html",
-      "date": "2026-11-26"
-    },
-    {
       "url": "https://www.qbitai.com/2026/11/513305.html",
       "date": "2026-11-27"
     },
@@ -435,6 +363,74 @@
     {
       "url": "https://www.qbitai.com/2026/12/514773.html",
       "date": "2026-12-03"
+    },
+    {
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.03696",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02814",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.16967",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02814",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.03696",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.02919",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.03069",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.03330",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.03493",
+      "date": "2026-12-04"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.03696",
+      "date": "2026-12-04"
     }
   ]
 }
