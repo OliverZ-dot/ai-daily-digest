@@ -1,54 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://www.qbitai.com/2026/11/513838.html",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/11/513915.html",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/11/513878.html",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/11/513872.html",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/11/513865.html",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/11/513824.html",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/11/513820.html",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
-      "date": "2026-11-30"
-    },
-    {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
-      "date": "2026-11-30"
-    },
-    {
       "url": "https://www.qbitai.com/2026/12/514071.html",
       "date": "2026-12-01"
     },
@@ -371,6 +323,14 @@
     {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
       "date": "2026-12-07"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/515891.html",
+      "date": "2026-12-08"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/515883.html",
+      "date": "2026-12-08"
     }
   ]
 }
