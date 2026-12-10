@@ -1,54 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://www.qbitai.com/2026/12/514404.html",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/12/514400.html",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/12/514331.html",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/12/514391.html",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/12/514369.html",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1048495/jensen-huang-donald-trump-ai-politics",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-      "date": "2026-12-02"
-    },
-    {
-      "url": "https://huggingface.co/blog/allenai/molmoweb2",
-      "date": "2026-12-02"
-    },
-    {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
       "date": "2026-12-03"
     },
@@ -359,6 +311,26 @@
     {
       "url": "https://arxiv.org/abs/2604.04078",
       "date": "2026-12-09"
+    },
+    {
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "date": "2026-12-10"
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "date": "2026-12-10"
+    },
+    {
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "date": "2026-12-10"
+    },
+    {
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "date": "2026-12-10"
+    },
+    {
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "date": "2026-12-10"
     }
   ]
 }
