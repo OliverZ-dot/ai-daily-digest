@@ -1,46 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/12/514545.html",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/12/514540.html",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/12/514860.html",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/12/514845.html",
-      "date": "2026-12-03"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/12/514773.html",
-      "date": "2026-12-03"
-    },
-    {
       "url": "https://openai.com/index/how-we-measure-alignment",
       "date": "2026-12-04"
     },
@@ -391,6 +351,22 @@
     {
       "url": "https://arxiv.org/abs/2612.13894",
       "date": "2026-12-10"
+    },
+    {
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "date": "2026-12-11"
+    },
+    {
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "date": "2026-12-11"
     }
   ]
 }
