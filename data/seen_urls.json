@@ -1,90 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.03696",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.02814",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://arxiv.org/abs/2603.16967",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.02814",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.03696",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.02919",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.03069",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.03330",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.03493",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.03696",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "date": "2026-12-04"
-    },
-    {
-      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-      "date": "2026-12-04"
-    },
-    {
       "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
       "date": "2026-12-05"
     },
@@ -467,6 +383,18 @@
     {
       "url": "https://arxiv.org/abs/2612.15841",
       "date": "2026-12-11"
+    },
+    {
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "date": "2026-12-12"
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "date": "2026-12-12"
     }
   ]
 }
