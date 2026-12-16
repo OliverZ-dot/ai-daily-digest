@@ -1,50 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://www.qbitai.com/2026/12/515891.html",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/12/515883.html",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://huggingface.co/blog/allenai/specter3",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
-      "date": "2026-12-08"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/12/516051.html",
-      "date": "2026-12-08"
-    },
-    {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
       "date": "2026-12-09"
     },
@@ -463,6 +419,10 @@
     {
       "url": "https://arxiv.org/abs/2612.21282",
       "date": "2026-12-15"
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+      "date": "2026-12-16"
     }
   ]
 }
