@@ -1,86 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.14725",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.07676",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.07676",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.14731",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.15424",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.13082",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.15424",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.14970",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.15470",
-      "date": "2026-12-10"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.13894",
-      "date": "2026-12-10"
-    },
-    {
       "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
       "date": "2026-12-11"
     },
@@ -439,6 +359,22 @@
     {
       "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
       "date": "2026-12-17"
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/517805.html",
+      "date": "2026-12-18"
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "date": "2026-12-18"
     }
   ]
 }
