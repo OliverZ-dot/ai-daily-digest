@@ -1,22 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "date": "2026-12-13"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/12/516739.html",
-      "date": "2026-12-13"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/12/516815.html",
-      "date": "2026-12-13"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/12/516751.html",
-      "date": "2026-12-13"
-    },
-    {
       "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
       "date": "2026-12-14"
     },
@@ -291,6 +275,18 @@
     {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
       "date": "2026-12-20"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/518072.html",
+      "date": "2026-12-21"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/518018.html",
+      "date": "2026-12-21"
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "date": "2026-12-21"
     }
   ]
 }
