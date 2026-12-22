@@ -1,50 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://arxiv.org/abs/2604.09712",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.18117",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.17833",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.17452",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.17756",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.17799",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.18321",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.18644",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.17775",
-      "date": "2026-12-14"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.19034",
-      "date": "2026-12-14"
-    },
-    {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
       "date": "2026-12-15"
     },
@@ -319,6 +275,38 @@
     {
       "url": "https://openai.com/index/voyager",
       "date": "2026-12-21"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/518477.html",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/518764.html",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/518752.html",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/518730.html",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/518713.html",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/518701.html",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/518693.html",
+      "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/518687.html",
+      "date": "2026-12-22"
     }
   ]
 }
