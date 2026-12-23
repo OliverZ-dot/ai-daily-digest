@@ -1,78 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://www.qbitai.com/2026/12/517336.html",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.19048",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.19234",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.22462",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.22656",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://arxiv.org/abs/2505.17512",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.19345",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.20577",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.20708",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.20946",
-      "date": "2026-12-15"
-    },
-    {
-      "url": "https://arxiv.org/abs/2612.21282",
-      "date": "2026-12-15"
-    },
-    {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
       "date": "2026-12-16"
     },
@@ -339,6 +267,30 @@
     {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
       "date": "2026-12-22"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/518952.html",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/518900.html",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/518985.html",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/518946.html",
+      "date": "2026-12-23"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/518942.html",
+      "date": "2026-12-23"
     }
   ]
 }
