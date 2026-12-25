@@ -1,26 +1,6 @@
 {
   "urls": [
     {
-      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "date": "2026-12-17"
-    },
-    {
-      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "date": "2026-12-17"
-    },
-    {
-      "url": "https://openai.com/index/global-post-election-report",
-      "date": "2026-12-17"
-    },
-    {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "date": "2026-12-17"
-    },
-    {
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "date": "2026-12-17"
-    },
-    {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
       "date": "2026-12-18"
     },
@@ -267,6 +247,66 @@
     {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
       "date": "2026-12-24"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/519396.html",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/519436.html",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/519147.html",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/519354.html",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://www.qbitai.com/2026/12/519374.html",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.37917",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.38635",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.38231",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.20935",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.38997",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.37911",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.38997",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.39160",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.39527",
+      "date": "2026-12-25"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.39152",
+      "date": "2026-12-25"
     }
   ]
 }
